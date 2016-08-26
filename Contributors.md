@@ -6,4 +6,4 @@ Should your name be here? Let us know!
 
 
 ## Developers
-- [Seth Clydesdale](https://github.com/adel759) aka "Adel Rehan" - Founder of the Dev-Point Edge Project
+- [Adel Rehan](https://www.facebook.com/Adel759) - Founder of the Dev-Point Edge Project
