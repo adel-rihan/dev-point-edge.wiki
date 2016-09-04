@@ -1,4 +1,4 @@
-[<< Back to FAE Control Panel Guide](https://github.com/adel759/dev-point-edge/wiki/FAE-Control-Panel-Guide)
+[<< Back to DPE Control Panel Guide](https://github.com/adel759/dev-point-edge/wiki/FAE-Control-Panel-Guide)
 
 Once Dev-Point Edge has been installed, the ability to reinstall will become available.
 
