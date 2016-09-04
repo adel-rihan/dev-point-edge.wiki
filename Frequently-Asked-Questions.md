@@ -1,41 +1,41 @@
-[<< Back to home](https://github.com/adel759/dev-point-edge/wiki)
+[<< العودة إلى الرئيسية] (https://github.com/adel759/dev-point-edge/wiki)
 
-**Q : Is the installation safe ? Does it collect any data ?**
+** س: هل تركيبه آمن؟ هل يجمع أي بيانات؟ **
 
-**A :** Yes the installation is safe, there's nothing to worry about ! Dev-Point Edge collects no data during or after the installation. We're completely transparent, if you have any doubts feel free to review our source code or [contact us](http://arab-point.lolbb.com/f77-montada) to answer your questions !
-
-***
-
-**Q : Is Dev-Point Edge an official project of Dev-Point ?**
-
-**A :** No, we are not officially affiliated with Forumactif or their parent company. Dev-Point Edge is built by the community of Arab-Point ! 
+** ج: ** نعم التثبيت الآمن، لا يوجد شيء يدعو للقلق! الاستايل لا بجمع أية بيانات أثناء أو بعد التثبيت.
 
 ***
 
-**Q : Is this theme REALLY free ?**
+** س: هل الاستايل  مشروعا رسميا من أحلى منتدي **؟
 
-**A :** Yes it's 100% free, no strings attached ! I wanted to create a modern and responsive theme for Dev-Point, because the current forum versions provided are dated and not mobile friendly. Dev-Point Edge is the answer if you want a modern, mobile friendly design !
-
-***
-
-**Q : Why does the DPE Control Panel say I have to log in to my Admin Panel before I can use it ? Is it trying to steal my password ?**
-
-**A :** No, Dev-Point Edge will NOT steal your password. This error message only occurs on forums with the security option "Confirm password to administration access" enabled. If you have not logged into your admin panel, this message will appear. It asks you to log in, because the FAE Control Panel needs access to the Admin Panel, otherwise it cannot install, uninstall, update, or do anything for that matter.
+** ج: ** لا، نحن لا ننتمي رسميا لأحلى منتدى أو الشركة الأم.
 
 ***
 
-**Q : Can I remove the links "Dev-Point Edge vX.X.X" and "Submit Feedback" from the footer ?**
+** س: هل هذا الاستايل مجانا حقا **؟
 
-**A :** Yes, you're free to modify this theme as you see fit ! However, keeping a link to this repository in your footer helps support this project and shows courtesy to the developers. It is your choice if you want to support our work or not. :wink:
-
-***
-
-**Q : Is there only one theme for Dev-Point Edge ?**
-
-**A :** Yes, Dev-Point Edge has only the light theme !
+** ج: ** نعم انها مجانية 100٪، بدون قيود أو شروط! أردت أن اخلق استايل حديث, سريع الاستجابه لأحلى منتدي، لأن الإصدارات الحالية قديمه. أحلى نقطه التطوير هو الجواب إذا كنت ترغب في تصميم حديث!
 
 ***
 
-**Q : Why is the founder the only person allowed to use the control panel ?**
+** س: لماذا تقول لوحة تحكم DPE لا بد لي من تسجيل الدخول إلى لوحة التحكم لي قبل أن أتمكن من استخدامه؟ هل تحاول سرقة كلمة المرور الخاصة بي؟ **
 
-**A :** Dev-Point only allows the forum Founder to edit the forum templates, so this can pose a major problem if a normal admin tried to install Dev-Point Edge ; only a portion of it would be installed.
+** ج: ** لا، Dev-Point Edge لن يسرق كلمة المرور الخاصة بك. تحدث رسالة الخطأ هذه فقط على المنتديات التي تمكن الخيار الأمني ​​"تأكيد كلمة السر للوصول إلى الإدارة". إذا لم تكن قد قمت بتسجيل الدخول إلى لوحة الاداره، سوف تظهر هذه الرسالة. هذه الرساله تطلب منك تسجيل الدخول، لأن لوحة تحكم DPE تحتاج إلى الوصول إلى لوحة الاداره، وإلا فإنه لا يمكن تثبيت أو إلغاء تثبيت الاستايل، أو القيام بأي شيء في هذا الشأن.
+
+***
+
+** س: هل يمكنني إزالة روابط "Dev-Point vX.X.X" و "Adel Rehan" من الـ Footer **؟
+
+** ج: ** نعم، أنت حر في تعديل هذا الموضوع علي النحو الذي تراه مناسبا! ومع ذلك، الحفاظ على الوصلات في Footer الصفحة الخاصة بك يساعد على دعم هذا المشروع ويبين مجاملة للمطورين. ومن اختيارك إذا كنت ترغب في دعم عملنا أم لا. :غمزة:
+
+***
+
+** س: هل هناك لون واحد فقط لـ Dev-Point Edge **؟
+
+** ج: ** نعم، Dev-Point Edge يحتوي فقط على اللون الفاتح!
+
+***
+
+** س: لماذا المؤسس هو الشخص الوحيد الذي يسمح له باستخدام لوحة التحكم **
+
+** ج: ** احلي منتدي تسمح فقط لمؤسس المنتدي تحرير قوالب المنتدى، لذلك هذا يمكن أن يشكل مشكلة كبيرة إذا حاول المدير العادي تثبيت Dev-Point Edge. فقط جزء منه سيتم تركيبه.
