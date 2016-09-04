@@ -1,8 +1,8 @@
-[<< Back to FAE Control Panel Guide](https://github.com/adel759/dev-point-edge/wiki/FAE-Control-Panel-Guide)
+[<< Back to DPE Control Panel Guide](https://github.com/adel759/dev-point-edge/wiki/FAE-Control-Panel-Guide)
 
-Here we will walk you through installing Dev-Point Edge. Please note that to install FAE you MUST be logged into the foundation account on your forum, because the install requires founder-level access to the admin panel. If you're already logged into your founder account you're ready to go !
+Here we will walk you through installing Dev-Point Edge. Please note that to install DPE you MUST be logged into the foundation account on your forum, because the install requires founder-level access to the admin panel. If you're already logged into your founder account you're ready to go !
 
-Before proceeding, if you have any questions or concerns about installing Dev-Point Edge, please know that we're willing to answer any questions you may have about the installation. To ask your question please leave a reply in --> [**this topic**](http://fmdesign.forumotion.com/t702-forumactif-edge-installation-questions#13928).
+Before proceeding, if you have any questions or concerns about installing Dev-Point Edge, please know that we're willing to answer any questions you may have about the installation. To ask your question please leave a topic in --> [**this forum**](http://arab-point.lolbb.com/f77-montada).
 
 
 **Quick Navigation**
@@ -42,7 +42,7 @@ Backup Method : Download and save OR copy the link of any images that you want t
 
 ## Setting up the control panel
 
-Once you've backed up all the files you want to keep or transfer to FAE, it's time to install the control panel. Dev-Point Edge uses its own control panel to automatically install all the necessary files on your forum from this Github Repository. You can also uninstall the theme, or check for updates on github using this very same control panel. To install the FAE Control Panel you need to go to the following path in your Admin Panel : 
+Once you've backed up all the files you want to keep or transfer to FAE, it's time to install the control panel. Dev-Point Edge uses its own control panel to automatically install all the necessary files on your forum from this Github Repository. You can also uninstall the theme, or check for updates on github using this very same control panel. To install the DPE Control Panel you need to go to the following path in your Admin Panel : 
 
 Admin Panel > Modules > HTML Pages Management > Create in advanced mode (HTML)
 
@@ -54,14 +54,14 @@ Fill in the form as follows : _[(See Image)](http://i35.servimg.com/u/f35/18/45/
 
 **Use this page as homepage ? :** No
 
-**Page Content :** Last but not least you need to copy the contents from [installer.html](https://github.com/SethClydesdale/forumactif-edge/blob/master/installer.html) and paste them as this new HTML page's page content.
+**Page Content :** Last but not least you need to copy the contents from [installer.html](https://github.com/adel759/dev-point-edge/blob/master/installer.html) and paste them as this new HTML page's page content.
 
 Once you've completed these steps click the submit button and proceed to the next section.
 
 
 ## Installing Dev-Point Edge
 
-Now that you have the FAE Control Panel installed, you can begin the installation process for Dev-Point Edge. To get to the control panel click the [small magnifying glass](http://i35.servimg.com/u/f35/18/45/41/65/html-p11.png) on your newly created HTML page. Once you're in your control panel, click the ["Install"](http://i35.servimg.com/u/f35/18/45/41/65/instal10.png) button to begin the installation process. 
+Now that you have the DPE Control Panel installed, you can begin the installation process for Dev-Point Edge. To get to the control panel click the [small magnifying glass](http://i35.servimg.com/u/f35/18/45/41/65/html-p11.png) on your newly created HTML page. Once you're in your control panel, click the ["Install"](http://i35.servimg.com/u/f35/18/45/41/65/instal10.png) button to begin the installation process. 
 
 You should be met with a [secondary confirmation message](http://i35.servimg.com/u/f35/18/45/41/65/instal11.png) ; this will be your last chance to go back and backup any files you want to keep. If you backed up everything you wanted to, click the "Ok" button to begin the installation, otherwise click "Cancel" if you have unfinished business to clean up before installing FAE. 
 
