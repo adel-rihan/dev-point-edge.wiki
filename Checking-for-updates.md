@@ -1,5 +1,5 @@
 <div dir="rtl" xml:lang="ar" lang="ar">
-<p><a href="https://github.com/adel759/dev-point-edge/wiki/FAE-Control-Panel-Guide">&lt;&lt; الرجوع إلى دليل لوحة تحكم DPE</a></p>
+<p><a href="https://github.com/adel759/dev-point-edge/wiki/DPE-Control-Panel-Guide">&lt;&lt; الرجوع إلى دليل لوحة تحكم DPE</a></p>
 
 <p>بمجرد تركيب استايل Dev-Point Edge، امكانية التحقق من وجود تحديثات تصبح متوفرة.</p>
 
