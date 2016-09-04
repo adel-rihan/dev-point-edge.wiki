@@ -1,9 +1,9 @@
-[<< Back to home](https://github.com/adel759/dev-point-edge/wiki)
+[<< العودة إلى الرئيسية] (https://github.com/adel759/dev-point-edge/wiki)
 
-This page is a show of appreciation to those who have helped make this project what it is! Below you'll find a list of people who contributed to the Dev-Point Edge project, both on Github and the development forum.
+هذه الصفحة هي لاظهار التقدير لأولئك الذين ساهموا في جعل هذا المشروع ما هو عليه! أدناه ستجد قائمة من الأشخاص الذين ساهموا في مشروع Dev-Point Edge، سواء على Github ومنتدى نقطة العرب.
 
-Should your name be here? Let us know!
+ينبغي أن يكون اسمك هنا؟ اسمحوا لنا أن نعرف!
 
 
-## Developers
-- [Adel Rehan](https://www.facebook.com/Adel759) - Founder of the Dev-Point Edge Project
+## المطورون
+- [Adel Rehan] (https://www.facebook.com/Adel759) - مؤسس مشروع Dev-Point Edge
