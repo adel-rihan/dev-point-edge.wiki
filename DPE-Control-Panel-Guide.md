@@ -1,5 +1,5 @@
 <div dir="rtl" xml:lang="ar" lang="ar">
-<p><a href="https://github.com/adel759/dev-point-edge/wiki">&lt;&lt; عودة إلى الصفحة الرئيسية</a></p>
+<p><a href="https://github.com/adel759/dev-point-edge/wiki">&lt;&lt; العودة إلى الرئيسية</a></p>
 
 <p>ما هي "لوحة تحكم DPE"؟ تسمح لوحة تحكم DPE لك لإدارة العديد من الخيارات المختلفة لـ Dev-Point Edge، وضروري لتثبيت DPE. بمجرد تثبيت Dev-Point Edge، سوف تصبح هذه الخيارات متاحة لك. يرجى الاطلاع على الروابط أدناه لمعرفة المزيد حول الخيارات التي توفرها لوحة التحكم.</p>
 
