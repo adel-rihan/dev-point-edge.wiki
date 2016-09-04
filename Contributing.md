@@ -1,13 +1,13 @@
-[<< Back to home](https://github.com/adel759/dev-point-edge/wiki)
+[<< العودة إلى الرئيسية] (https://github.com/adel759/dev-point-edge/wiki)
 
-Dev-Point Edge is built by the community, so that means you can help improve and support this project as well ! There are a number of ways you can help contribute to the Dev-Point Edge project. 
+الاستايل يتطور باستمرار لأنه مفتوح المصدر، وهذا يعني أنك يمكن أن تساعد في تحسين ودعم هذا المشروع! وهناك عدد من الطرق التي يمكن أن تساعد في المساهمة في مشروع Dev-Point Edge.
 
-**You can :**
+**تستطيع :**
 
-1. Fork the repository and make + propose changes of your own.
-2. Leave us [**suggestions and feedback**](http://arab-point.lolbb.com/f77-montada).
-3. Assist us with any ongoing [**issues**](https://github.com/adel759/dev-point-edge/issues).
-4. [**Provide assistance**](http://arab-point.lolbb.com/f77-montada) to users of Dev-Point Edge.
-5. Support the project by spreading the word about Dev-Point Edge.
+1. اقتراح التغييرات الخاصة بك.
+2. اترك لنا [** الاقتراحات والملاحظات **] (http://arab-point.lolbb.com/f77-montada).
+3. اخبرنا بـ[المشاكل ** **] (https://github.com/adel759/dev-point-edge/issues) الحاليه.
+4. [** تقديم المساعدة **] (http://arab-point.lolbb.com/f77-montada) لمستخدمي Dev-Point Edge.
+5. دعم المشروع من خلال نشر كلمة عن Dev-Point Edge.
 
-Any support you're willing to offer us is greatly appreciated. Let's make this the best forum version for Dev-Point, together !
+أي دعم كنت على استعداد لتقدم لنا هو موضع تقدير كبير. دعونا نجعل هذا الاستايل أفضل نسخة لاحلي منتدي، جنبا إلى جنب!
