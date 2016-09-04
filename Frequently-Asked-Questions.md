@@ -6,15 +6,9 @@
 
 ***
 
-**Q : Why isn't Forumactif Edge in my language ?**
-
-**A :** I don't know every language since I'm only one person, as such I allow members of Dev-Point Edge to submit translations. If a translation is not available for your language please [click here](https://github.com/SethClydesdale/forumactif-edge/wiki/Translating) to learn how to submit one.
-
-***
-
 **Q : Is Dev-Point Edge an official project of Dev-Point ?**
 
-**A :** No, we are not officially affiliated with Forumactif or their parent company. Forumactif Edge is built by the community of Dev-Point ! 
+**A :** No, we are not officially affiliated with Forumactif or their parent company. Dev-Point Edge is built by the community of Arab-Point ! 
 
 ***
 
@@ -24,7 +18,7 @@
 
 ***
 
-**Q : Why does the FAE Control Panel say I have to log in to my Admin Panel before I can use it ? Is it trying to steal my password ?**
+**Q : Why does the DPE Control Panel say I have to log in to my Admin Panel before I can use it ? Is it trying to steal my password ?**
 
 **A :** No, Dev-Point Edge will NOT steal your password. This error message only occurs on forums with the security option "Confirm password to administration access" enabled. If you have not logged into your admin panel, this message will appear. It asks you to log in, because the FAE Control Panel needs access to the Admin Panel, otherwise it cannot install, uninstall, update, or do anything for that matter.
 
