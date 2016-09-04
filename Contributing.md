@@ -7,10 +7,10 @@
 
 <ol>
 <li>اقتراح التغييرات الخاصة بك.</li>
-<li>اترك لنا <a href="http://arab-point.lolbb.com/f77-montada">** الاقتراحات والملاحظات **</a>.</li>
-<li>اخبرنا بـ<a href="https://github.com/adel759/dev-point-edge/issues">المشاكل ** **</a> الحاليه.</li>
+<li>اترك لنا <a href="http://arab-point.lolbb.com/f77-montada"><strong>الاقتراحات والملاحظات</strong></a>.</li>
+<li>اخبرنا بـ<a href="https://github.com/adel759/dev-point-edge/issues"><strong>المشاكل</strong></a> الحاليه.</li>
 <li>
-<a href="http://arab-point.lolbb.com/f77-montada">** تقديم المساعدة **</a> لمستخدمي Dev-Point Edge.</li>
+<a href="http://arab-point.lolbb.com/f77-montada"><strong>تقديم المساعدة</strong></a> لمستخدمي Dev-Point Edge.</li>
 <li>دعم المشروع من خلال نشر كلمة عن Dev-Point Edge.</li>
 </ol>
 
