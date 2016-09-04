@@ -5,9 +5,6 @@ What is "Dev-Point Edge" ? Dev-Point Edge ( or DP Edge, DPE ) is a new modern an
 What does Dev-Point Edge offer ?
 
 - Smart automated control panel that assists you with installation and other tasks.
-- Dynamic theme selector so your members can browse in the color they prefer.
-- Side panels for widgets and quick navigation so your forum has maximum space and accessibility.
-- Automatic color coding of posts based on usergroup affiliation.
 - Built in counter for reputation votes.
 - and more...
 
