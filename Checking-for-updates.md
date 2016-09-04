@@ -1,14 +1,14 @@
-[<< Back to DPE Control Panel Guide](https://github.com/adel759/dev-point-edge/wiki/FAE-Control-Panel-Guide)
+[<< الرجوع إلى دليل لوحة تحكم DPE] (https://github.com/adel759/dev-point-edge/wiki/FAE-Control-Panel-Guide)
 
-Once Dev-Point Edge has been installed, the ability to check for updates on Github becomes available.
+بمجرد تركيب استايل Dev-Point Edge، امكانية التحقق من وجود تحديثات تصبح متوفرة.
 
-![](http://i35.servimg.com/u/f35/18/21/60/73/captur13.png)
+! [] (http://i35.servimg.com/u/f35/18/21/60/73/captur13.png)
 
-When you click the "check for updates" button, a request is sent to the Github repository to see if your forum is up to date. If you are on the latest version nothing will happen, however if an update is found, FAE will begin to install it on your forum. Updates may include bug fixes or new features for Dev-Point Edge, be sure to read over the update notes provided by the updater for more information.
+عند النقر فوق زر "التحقق من وجود تحديثات"، يتم إرسال طلب إلى موقع Github لمعرفة ما إذا كان المنتدى الخاص بك هو آخر تحديث حتى الآن. إذا كنت تستخدم آخر تحديث لن يحدث شيء، ولكن إذا تم العثور على التحديث، وسوف تبدأ DPE تثبيته على المنتدى. ويمكن أن تشمل التحديثات إصلاح الأخطاء أو الميزات الجديدة لـ Dev-Point Edge، تأكد من قراءة مذكرات التحديث التي يقدمها المحدث لمزيد من المعلومات.
 
-## Alerts
-Dev-Point Edge comes default with a notification system for updates. When a new update is available, the founder will be notified with a small alert that displays once per session, depending on if there are any updates at that time. These alerts do not display when Dev-Point Edge is up to date.
+## تنبيهات
+Dev-Point Edge يأتي افتراضيا مع نظام إخطار للحصول على التحديثات. عندما يكون التحديث الجديد متوفر، سيتم إخطار المؤسس بواسطه تنبيه صغير يعرض مرة واحدة في كل دورة، وهذا يتوقف على ما إذا كان هناك أي تحديثات في ذلك الوقت. هذه التنبيهات لا تعرض عندما يكون Dev-Point Edge آخر تحديث.
 
-![](http://i35.servimg.com/u/f35/18/21/60/73/captur14.png)
+! [] (http://i35.servimg.com/u/f35/18/21/60/73/captur14.png)
 
-It is recommended that you keep Dev-Point Edge up to date for the best experience!
+فمن المستحسن أن تحافظ على Dev-Point Edge محدث للحصول على أفضل تجربة!
