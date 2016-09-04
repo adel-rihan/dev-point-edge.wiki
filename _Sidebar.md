@@ -1,6 +1,6 @@
 #### [Dev-Point Edge - Home](https://github.com/adel759/dev-point-edge/wiki)
 
-[**DPE Control Panel - Guide**](https://github.com/adel759/dev-point-edge/wiki/FAE-Control-Panel-Guide)
+[**DPE Control Panel - Guide**](https://github.com/adel759/dev-point-edge/wiki/DPE-Control-Panel-Guide)
 - [Installing](https://github.com/adel759/dev-point-edge/wiki/Installing)
 - [Reinstalling](https://github.com/adel759/dev-point-edge/wiki/Reinstalling)
 - [Uninstalling](https://github.com/adel759/dev-point-edge/wiki/Uninstalling)
