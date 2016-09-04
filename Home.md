@@ -1,23 +1,32 @@
-# Dev-Point Edge
+<div dir="rtl" xml:lang="ar" lang="ar">
 
-What is "Dev-Point Edge" ? Dev-Point Edge ( or DP Edge, DPE ) is a new modern and responsive forum theme for [Forumotion](http://www.forumotion.com/) forums, that is like an entirely new forum version in itself. It comes ready with numerous plugins and best of all it's responsive, so you can browse on your mobile device without any problems !
+<h1><a id="user-content-dev-point-edge" class="anchor" href="#dev-point-edge" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Dev-Point Edge</h1>
 
-What does Dev-Point Edge offer ?
+<p>ما هو "Dev-Point Edge"؟ Dev-Point Edge ( أو DP Edge, DPE ) هو استايل حديث وسريع الاستجابه لـ <a href="http://www.forumotion.com/"> أحلى المنتديات </a>، وكأنه نسخة منتدى جديده تماما في حد ذاته. ويأتي مع العديد من الإضافات وأفضل ما في مميزاته انه سريع الاستجابه، حتى تتمكن من التصفح دون أي مشاكل!</p>
 
-- Smart automated control panel that assists you with installation and other tasks.
-- Advanced notification center.
-- Advanced upper bar.
-- and more...
+<p>ماذا يقدم Dev-Point Edge؟</p>
 
-Dev-Point Edge will constantly evolve because it's open source and managed by the community. That means we'll take feedback, suggestions, and reports from the community -- that's right, **your** voice can shape the future of this project ! If you'd like to install Dev-Point Edge on your Forumotion forum, please see the link below which includes detailed instructions on how to install the theme along with additional information on Dev-Point Edge that's constantly changing.
+<ul>
+<li>لوحة تحكم ذكية تساعدك في تثبيت الاستايل وغيرها من المهام.</li>
+<li>مركز الاشعارات متطور.</li>
+<li>شريط علوي متطور.</li>
+<li>و اكثر...</li>
+</ul>
 
-- [**How to install Dev-Point Edge**](https://github.com/adel759/dev-point-edge/wiki/Installing)
+<p>الاستايل يتطور باستمرار لأنه مفتوح المصدر. وهذا يعني أننا سنأخذ ملاحظات والاقتراحات والتقارير من الاعضاء - هذا صحيح، ** صوتك ** يمكن أن يشكل مستقبل هذا المشروع! إذا كنت ترغب في تثبيت الاستايل فى منتداك الخاص بك، يرجى الاطلاع على الرابط أدناه والذي يتضمن تعليمات مفصلة حول كيفية تثبيت موضوع جنبا إلى جنب مع معلومات إضافية عن الاستايل تتغير باستمرار.</p>
 
-Not ready to install yet ? No problem ! Take a look around, check out the FAQ and previews below, or visit some links in the side panel to learn more about what Dev-Point Edge has to offer !
+<ul>
+<li><a href="https://github.com/adel759/dev-point-edge/wiki/Installing">** كيفية تثبيت Dev-Point Edge **</a></li>
+</ul>
 
-## FAQ
+<p>غير جاهز لتثبيت الاستايل حتى الآن؟ ليس هناك أى مشكلة ! القي نظرة حوله، واطلع على الأسئلة الشائعة والمعاينه أدناه، أو قم بزيارة بعض الروابط في اللوحة الجانبية لمعرفة المزيد حول ما يقدمه Dev-Point Edge!</p>
 
-Do you have any questions or concerns about Dev-Point Edge ? If so, feel free to check out [our FAQ](https://github.com/adel759/dev-point-edge/wiki/Frequently-Asked-Questions) page or contact us on the [support forum](http://arab-point.lolbb.com/f77-montada) ! We're always ready to answer your questions ! :wink:
+<h2><a id="user-content-التعليمات" class="anchor" href="#التعليمات" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>التعليمات</h2>
 
-## Preview
-You can find various previews of the theme below. [Click here](http://arab-point.lolbb.com/) if you'd like a live preview of Dev-Point Edge.
+<p>هل لديك أي أسئلة أو استفسارات حول Dev-Point Edge؟ إذا كان الأمر كذلك، فلا تتردد في مراجعة صفحة <a href="https://github.com/adel759/dev-point-edge/wiki/Frequently-Asked-Questions">الاسئلة الشائعة وأجوبتها</a> أو الاتصال بنا على <a href="HTTP:%20//arab-point.lolbb.com/f77-montada">منتدى الدعم</a>! نحن دائما على استعداد للإجابة على أسئلتكم! <g-emoji alias="wink" fallback-src="https://assets-cdn.github.com/images/icons/emoji/unicode/1f609.png"><img src="https://assets-cdn.github.com/images/icons/emoji/unicode/1f609.png" alt=":wink:" title=":wink:" class="emoji" height="20" width="20"></g-emoji></p>
+
+<h2><a id="user-content-معاينة" class="anchor" href="#معاينة" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>معاينة</h2>
+
+<p>يمكنك العثور على معاينات مختلفة من الرابط أدناه. <a href="http://arab-point.lolbb.com/">اضغط هنا</a> إذا كنت ترغب معاينة حية لـ Dev-Point Edge.</p>
+
+</div>
