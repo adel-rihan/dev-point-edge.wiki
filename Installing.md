@@ -1,80 +1,80 @@
-[<< Back to DPE Control Panel Guide](https://github.com/adel759/dev-point-edge/wiki/FAE-Control-Panel-Guide)
+[<< الرجوع إلى دليل لوحة تحكم DPE](https://github.com/adel759/dev-point-edge/wiki/DPE-Control-Panel-Guide)
 
-Here we will walk you through installing Dev-Point Edge. Please note that to install DPE you MUST be logged into the foundation account on your forum, because the install requires founder-level access to the admin panel. If you're already logged into your founder account you're ready to go !
+هنا سوف نريكم تثبيت Dev-Point Edge. يرجى ملاحظة أن لتثبيت DPE يجب أن تكون مسجلا بحساب مؤسس المنتدى، لأن التثبيت يتطلب الوصول إلى مستوى مؤسس المنتدي. إذا كنت بالفعل مسجيل الدخول إلى الحساب الخاص بالمؤسس اذا انت على استعداد للبدأ!
 
-Before proceeding, if you have any questions or concerns about installing Dev-Point Edge, please know that we're willing to answer any questions you may have about the installation. To ask your question please leave a topic in --> [**this forum**](http://arab-point.lolbb.com/f77-montada).
+قبل المتابعة، إذا كان لديك أي أسئلة أو استفسارات حول تثبيت Dev-Point Edge، واعلموا أننا على استعداد للرد على أية أسئلة قد تكون لديكم حول عملية التثبيت. لطرح سؤالك يرجى ترك موضوع في -> [**هذا المنتدى**](http://arab-point.lolbb.com/f77-montada).
 
 
-**Quick Navigation**
+**الإنتقال السريع**
 
-1. [Backing up your personal files](#backing-up-your-personal-files)
-2. [Setting up the control panel](#setting-up-the-control-panel)
-3. [Installing Dev-Point Edge](#installing-dev-point-edge)
-4. [Additional control panel tools](#additional-control-panel-tools)
+1. [النسخ الاحتياطي للملفات الشخصية الخاصة بك](#النسخ-الاحتياطي-للملفات-الشخصية-الخاصة-بك)
+2. [إعداد لوحة التحكم](#إعداد-لوحة-التحكم)
+3. [تثبيت Dev-Point Edge](#تثبيت-Dev-Point-Edge)
+4. [أدوات لوحة التحكم الإضافية](#أدوات-لوحة-التحكم-الإضافية)
 
-## Backing up your personal files
-Dev-Point Edge starts fresh as to avoid errors in installation, so this means your current theme, templates, and JavaScripts will be lost. Before installing Dev-Point Edge it's recommended that you backup the following content files on your computer in case you want to go back to your old theme or retrieve personal files for transfer into Dev-Point Edge.
+## النسخ الاحتياطي للملفات الشخصية الخاصة بك
+Dev-Point Edge يبدأ من جديد لتجنب الأخطاء في التثبيت، لذلك هذا يعني الاستايل الحالي، والقوالب، واكواد الجافا سكريبت ستفقد جميعها. قبل تثبيت Dev-Point Edge من المستحسن عمل نسخة احتياطية من ملفات المحتوى التالية على جهاز الكمبيوتر الخاص بك في حال كنت ترغب في العودة إلى المظهر القديم أو استرداد الملفات الشخصية لنقلهم إلى Dev-Point Edge.
 
 #### 1. CSS
 
-Location : Admin Panel > Display > Colors > CSS stylesheet
+المكان: لوحة الاداره> مظهر المنتدي> الألوان> ورقه تصميم CSS
 
-Backup Method : Copy contents and save to text pad. CSS will be overwritten with the Dev-Point Edge minified stylesheet.
+طريقة النسخ الاحتياطي: انسخ محتويات الصفحه واحفظها في ملف نصي. سيتم تغيير محتوي الـ CSS الخاص بك بأنماط Dev-Point Edge.
 
-#### 2. JavaScript
+#### 2. جافا سكريبت
 
-Location : Admin Panel > Modules > JavaScript codes management
+المكان: لوحة الاداره> عناصر اضافيه> إدارة أكواد Javascript
 
-Backup Method : Edit the scripts you want to backup and copy their contents to a text pad. ( Make a text file for each script ) All JavaScripts will be deleted to prevent errors due to incompatibilities with the forum version.
+طريقة النسخ الاحتياطي: تحرير النصوص التي تحتاج النسخ الاحتياطي وانسخ محتوياتها إلى ملف نصي. (اجعل ملف نصي لكل كود) سيتم حذف جميع ملفات الجافا سكريبت لمنع الأخطاء بسبب عدم التوافق مع إصدار المنتدى.
 
-#### 3. Templates
+#### 3. قوالب
 
-Location : Admin Panel > Display > Templates
+المكان: لوحة الاداره> مظهر المنتدي> القوالب
 
-Backup Method : Save any edited templates to a text pad that you want to keep. These will be overwritten later on in the installation.
+طريقة النسخ الاحتياطي: احفظ أية قوالب معدله تحتاج النسخ الاحتياطي في ملف نصي. سيتم تغييرها في وقت لاحق في التثبيت لذلك قم بحذف جميع القوالب بعد حفظها.
 
-#### 4. Images
+#### 4. الصور
 
-Location : Admin Panel > Display > Pics Management > Advanced
+المكان: لوحة الاداره> مظهر المنتدي> إدارة الصور> خيارات متقدمة
 
-Backup Method : Download and save OR copy the link of any images that you want to keep. All images will be replaced with Dev-Point Edge's default image set during installation.
-
-
-## Setting up the control panel
-
-Once you've backed up all the files you want to keep or transfer to FAE, it's time to install the control panel. Dev-Point Edge uses its own control panel to automatically install all the necessary files on your forum from this Github Repository. You can also uninstall the theme, or check for updates on github using this very same control panel. To install the DPE Control Panel you need to go to the following path in your Admin Panel : 
-
-Admin Panel > Modules > HTML Pages Management > Create in advanced mode (HTML)
-
-Fill in the form as follows : _[(See Image)](http://i35.servimg.com/u/f35/18/45/41/65/html-p10.png)_
-
-**Title :** Dev-Point Edge Control Panel
-
-**Do you wish to use your forum header and footer ? :** Yes
-
-**Use this page as homepage ? :** No
-
-**Page Content :** Last but not least you need to copy the contents from [installer.html](https://github.com/adel759/dev-point-edge/blob/master/installer.html) and paste them as this new HTML page's page content.
-
-Once you've completed these steps click the submit button and proceed to the next section.
+طريقة النسخ الاحتياطي: قم بتحميل وحفظ أو نسخ رابط من أي الصور التي تريد الاحتفاظ بها. سيتم استبدال جميع الصور مع مجموعة الصورة الافتراضية Dev-Point Edge خلال التثبيت.
 
 
-## Installing Dev-Point Edge
+## إعداد لوحة التحكم
 
-Now that you have the DPE Control Panel installed, you can begin the installation process for Dev-Point Edge. To get to the control panel click the [small magnifying glass](http://i35.servimg.com/u/f35/18/45/41/65/html-p11.png) on your newly created HTML page. Once you're in your control panel, click the ["Install"](http://i35.servimg.com/u/f35/18/45/41/65/instal10.png) button to begin the installation process. 
+بعد الانتهاء من النسخ الاحتياطي لكافة الملفات التي تريد الاحتفاظ بها أو نقلها إلى DPE، حان الوقت لتثبيت لوحة التحكم. يستخدم Dev-Point Edge لوحة التحكم الخاصة به لتثبيت كافة الملفات الضرورية تلقائيا على منتداكم من موقع Github. يمكنك أيضا إلغاء تثبيت هذا الاستايل، أو للتحقق من التحديثات على Github باستخدام لوحة التحكم ذاتها ايضا. لتثبيت لوحة تحكم DPE عليك أن تذهب إلى المسار التالي في لوحة الاداره:
 
-You should be met with a [secondary confirmation message](http://i35.servimg.com/u/f35/18/45/41/65/instal11.png) ; this will be your last chance to go back and backup any files you want to keep. If you backed up everything you wanted to, click the "Ok" button to begin the installation, otherwise click "Cancel" if you have unfinished business to clean up before installing FAE. 
+المكان: لوحة الاداره> عناصر اضافيه> إدارة صفحات HTML> (HTML) إنشاء باستعمال النمط المتقدم
 
-After clicking "Ok" all you need to do is sit back, maybe grab a snack, and watch the installation process unfold. Once the installation reaches 100% you have successfully installed Dev-Point Edge ! Congratulations and welcome to a NEW look for Dev-Point !
+ملء النموذج كما يلي: _[(انظر الصورة)](http://i35.servimg.com/u/f35/18/45/41/65/html-p10.png)_
 
-![](http://i.imgur.com/tQIWBQm.gif?1)
-_*Not actual installation speed_
+**العنوان:** Dev-Point Edge Control Panel
+
+**هل تود استعمال أعلى و أسفل صفحة منتداك؟ :** نعم
+
+**استعمال هذه الصفحة كصفحة رئيسية؟ :** لا
+
+**محتوى الصفحة:** وأخيرا وليس آخرا تحتاج إلى نسخ محتويات من [installer.html](https://github.com/adel759/dev-point-edge/blob/master/installer.html) وتضعهم كمحتوى صفحة الـ HTML الجديدة.
+
+وبمجرد الانتهاء من هذه الخطوات انقر على زر قدم.
 
 
-## Additional Control Panel Tools
+## تركيب Dev-Point Edge
 
-Once the installation has completed two new actions are unlocked ; One is "Uninstallation" and the other is "Check for updates", install is also renamed to "Reinstall". For more information on these tools please click on the link that interests you.
+الآن اصبح لديك لوحة تحكم DPE مثبتة، يمكنك أن تبدأ عملية التثبيت لـ Dev-Point Edge. للوصول إلى لوحة التحكم انقر على [العدسة المكبرة الصغيرة](http://i35.servimg.com/u/f35/18/45/41/65/html-p11.png) في صفحة HTML التي تم إنشاؤها حديثا. عندما تفتح لوحة التحكم، انقر فوق زر ["Install"](http://i35.servimg.com/u/f35/18/45/41/65/instal10.png) لبدء عملية التثبيت.
 
-- [Reinstalling](https://github.com/adel759/dev-point-edge/wiki/Reinstalling)
-- [Uninstalling](https://github.com/adel759/dev-point-edge/wiki/Uninstalling)
-- [Checking for updates](https://github.com/adel759/dev-point-edge/wiki/Checking-for-updates)
+يجب أن تتحقق من [رسالة التأكيد الثانوية](http://i35.servimg.com/u/f35/18/45/41/65/instal11.png)؛ هذه ستكون الفرصة الأخيرة لتعود وتقوم بالنسخ الاحتياطي لأي ملفات تريد الاحتفاظ بها. إذا قمت بنسخ احتياطي لكل ما تريد، انقر فوق زر "موافق" لبدء عملية التثبيت، وإلا انقر على زر "إلغاء" إذا كان لديك أعمال غير منجزة لانهائها قبل تثبيت DPE.
+
+بعد النقر على "موافق" كل ما عليك القيام به هو الجلوس، وربما الحصول على وجبة خفيفة، ومشاهدة عملية التثبيت تكتمل. بمجرد أن يصل التثبيت الي 100٪ يكون تم تثبيت Dev-Point Edge بنجاح! التهاني والترحيب لنظرة جديدة للمنتدي!
+
+![](http://i.imgur.com/tQIWBQm.gif؟1)
+_*ليست سرعه التثبيت الفعلي_
+
+
+## أدوات لوحة تحكم إضافية
+
+وبمجرد الانتهاء من التثبيت اثنين من الإجراءات الجديدة تظهر لك. واحد هو " تثبيت" والآخر هو "Checking for updates"، وInstall سميت ب "Reinstall". لمزيد من المعلومات حول هذه الأدوات الرجاء الضغط على الرابط الذي يهمك.
+
+- [إعادة تثبيت](https://github.com/adel759/dev-point-edge/wiki/Reinstalling)
+- [إلغاء تثبيت](https://github.com/adel759/dev-point-edge/wiki/Uninstalling)
+- [التحقق من وجود تحديثات](https://github.com/adel759/dev-point-edge/wiki/Checking-for-updates)
