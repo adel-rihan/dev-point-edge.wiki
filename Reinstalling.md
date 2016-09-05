@@ -1,14 +1,14 @@
-[<< Back to DPE Control Panel Guide](https://github.com/adel759/dev-point-edge/wiki/FAE-Control-Panel-Guide)
+[<< الرجوع إلى دليل لوحة تحكم DPE](https://github.com/adel759/dev-point-edge/wiki/DPE-Control-Panel-Guide)
 
-Once Dev-Point Edge has been installed, the ability to reinstall will become available.
+بمجرد تثبيت Dev-Point Edge، تصبح لك القدرة على إعادة تثبيته مره اخري.
 
 ![](http://i35.servimg.com/u/f35/18/21/60/73/captur10.png)
 
-Clicking reinstall will bring up the same confirmation as install, because it does the exact same thing only you're reinstalling all files related to Dev-Point Edge. You should only reinstall FAE for the following reasons.
+عند الضغط علي إعادة التثبيت ستظهر نفس رساله التأكيد كما ظهرت عتد التثبيت، لأنه يفعل الشيء نفسه بالضبط فقط انت تعيد تثبيت كل الملفات المتعلقة بـ Dev-Point Edge. يجب إعادة التثبيت DPE للأسباب التالية فقط.
 
-1. The install didn't complete successfully.
-2. You messed up the templates, JavaScripts, CSS, or certain options and don't know how to fix them.
-3. You made no major changes and just want to sync all files on the forum with the files on Github.
-4. You made changes to FAE, but weren't satisfied with the results and want to revert to the default theme.
+1. التثبيت لم يكتمل بنجاح.
+2. افسدت القوالب، اكواد الجافاسكريبت، ورقه الـ CSS، أو خيارات معينة، ولا تعرف كيفية اصلاحها.
+3. لم تجر أية تغييرات كبيرة وتريد فقط مزامنة كافة الملفات على المنتدى مع الملفات على Github.
+4. اجريت تغييرات على DPE، ولكنك لم تكن راضيا عن النتائج وتريد العودة إلى الشكل الافتراضي.
 
-Please remember to backup any personal content files that you want to keep before reinstalling, because all templates, css, and javascripts will be deleted.
+يرجى تذكر عمل نسخ احتياطي لأي محتوي شخصي تريد أن تحتفظ بها قبل إعادة التثبيت، لأنه سيتم حذف جميع القوالب، ورقه الـ CSS، والجافاسكريبتس.
