@@ -1,9 +1,9 @@
-[<< Back to DPE Control Panel Guide](https://github.com/adel759/dev-point-edge/wiki/FAE-Control-Panel-Guide)
+[<< الرجوع إلى دليل لوحة تحكم DPE](https://github.com/adel759/dev-point-edge/wiki/DPE-Control-Panel-Guide)
 
-Once Dev-Point Edge has been installed, the ability to uninstall will become available.
+بمجرد تثبيت Dev-Point Edge، تصبح لك القدرة على إلغاء تثبيته.
 
 ![](http://i35.servimg.com/u/f35/18/21/60/73/captur11.png)
 
-The uninstall button allows you to do just that ; Uninstall Dev-Point Edge. The uninstallation process will revert your forum back to the default phpbb3 theme, deleting all files related to FAE in the process. If you're not satisfied with Dev-Point Edge or just want to try another theme, please feel free to use this option to clean up all of FAE's assets. Before uninstalling, it is recommended that you backup all your personal content files, such as CSS, Templates, and JavaScripts, because they will be deleted in the process.
+زر إلغاء التثبيت يسمح لك أن تفعل ذلك فقط ; إلغاء تثبيت Dev-Point Edge. وعملية إلغاء التثبيت ترجع مظهر منتداك لاستايل phpBB2 الافتراضي، وحذف جميع الملفات المتعلقة بـ DPE في هذه العملية. إذا كنت غير راض مع Dev-Point Edge أو ترغب فقط في تجربه استايل آخر، لا تتردد في استخدام هذا الخيار لتنظيف كافة ملفات DPE و. قبل إلغاء التثبيت، فمن المستحسن أن تقوم بنسخ احتياطي لجميع الملفات الشخصية، مثل CSS، قوالب، و JavaScripts، لأنه سيتم حذفهم في هذه العملية.
 
-If you are at all unsatisfied with Dev-Point Edge, please let us know why by [opening an issue](https://github.com/adel759/dev-point-edge/issues/new) so we can improve upon it. Any suggestions, reports, etc.. are greatly appreciated !
+إذا كنت في كل راضين مع Dev-Point Edge، واسمحوا لنا أن نعرف سبب ذلك عن طريق [فتح موضوع جديد بالمشكله](https://github.com/adel759/dev-point-edge/issues/new) حتى نتمكن من تحسين ذلك. أي اقتراحات، تقارير، وما إلى ذلك .. هي موضع تقدير كبير!
