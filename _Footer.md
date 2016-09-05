@@ -1,1 +1,1 @@
-[Home](https://github.com/adel759/dev-point-edge/wiki) • [Free Forums](http://www.forumotion.com/) • [Dev-Point Edge Support](http://arab-point.lolbb.com/f77-montada) • [Submit Feedback](http://arab-point.lolbb.com/f77-montada)
+[الرئيسية](https://github.com/adel759/dev-point-edge/wiki) • [منتدي مجاني](http://www.ahlamontada.com/) • [دعم Dev-Point Edge](http://arab-point.lolbb.com/f77-montada) • [ارسال ملاحظة](http://arab-point.lolbb.com/f77-montada)
