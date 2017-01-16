@@ -1,9 +1,11 @@
-[<< Back to DPE Control Panel Guide](https://github.com/adel759/dev-point-edge/wiki/FAE-Control-Panel-Guide)
+<div dir="rtl" xml:lang="ar" lang="ar">
+<p><a href="https://github.com/adel759/dev-point-edge/wiki/DPE-Control-Panel-Guide">&lt;&lt; ÇáÑÌæÚ Åáì Ïáíá áæÍÉ ÊÍßã DPE</a></p>
 
-Once Dev-Point Edge has been installed, the ability to uninstall will become available.
+<p>ÈãÌÑÏ ÊËÈíÊ Dev-Point Edge¡ ÊÕÈÍ áß ÇáŞÏÑÉ Úáì ÅáÛÇÁ ÊËÈíÊå.</p>
 
-![](http://i35.servimg.com/u/f35/18/21/60/73/captur11.png)
+<p><img src="https://camo.githubusercontent.com/44f9b704b79000c5d57af6d8f09514506f603976/687474703a2f2f6933352e73657276696d672e636f6d2f752f6633352f31382f32312f36302f37332f63617074757231312e706e67" alt="" data-canonical-src="http://i35.servimg.com/u/f35/18/21/60/73/captur11.png"></p>
 
-The uninstall button allows you to do just that ; Uninstall Dev-Point Edge. The uninstallation process will revert your forum back to the default phpbb3 theme, deleting all files related to FAE in the process. If you're not satisfied with Dev-Point Edge or just want to try another theme, please feel free to use this option to clean up all of FAE's assets. Before uninstalling, it is recommended that you backup all your personal content files, such as CSS, Templates, and JavaScripts, because they will be deleted in the process.
+<p>ÒÑ ÅáÛÇÁ ÇáÊËÈíÊ íÓãÍ áß Ãä ÊİÚá Ğáß İŞØ ; ÅáÛÇÁ ÊËÈíÊ Dev-Point Edge. æÚãáíÉ ÅáÛÇÁ ÇáÊËÈíÊ ÊÑÌÚ ãÙåÑ ãäÊÏÇß áÇÓÊÇíá phpBB2 ÇáÇİÊÑÇÖí¡ æÍĞİ ÌãíÚ ÇáãáİÇÊ ÇáãÊÚáŞÉ ÈÜ DPE İí åĞå ÇáÚãáíÉ. ÅĞÇ ßäÊ ÛíÑ ÑÇÖ ãÚ Dev-Point Edge Ãæ ÊÑÛÈ İŞØ İí ÊÌÑÈå ÇÓÊÇíá ÂÎÑ¡ áÇ ÊÊÑÏÏ İí ÇÓÊÎÏÇã åĞÇ ÇáÎíÇÑ áÊäÙíİ ßÇİÉ ãáİÇÊ DPE æ. ŞÈá ÅáÛÇÁ ÇáÊËÈíÊ¡ İãä ÇáãÓÊÍÓä Ãä ÊŞæã ÈäÓÎ ÇÍÊíÇØí áÌãíÚ ÇáãáİÇÊ ÇáÔÎÕíÉ¡ ãËá CSS¡ ŞæÇáÈ¡ æ JavaScripts¡ áÃäå ÓíÊã ÍĞİåã İí åĞå ÇáÚãáíÉ.</p>
 
-If you are at all unsatisfied with Dev-Point Edge, please let us know why by [opening an issue](https://github.com/adel759/dev-point-edge/issues/new) so we can improve upon it. Any suggestions, reports, etc.. are greatly appreciated !
+<p>ÅĞÇ ßäÊ İí ßá ÑÇÖíä ãÚ Dev-Point Edge¡ æÇÓãÍæÇ áäÇ Ãä äÚÑİ ÓÈÈ Ğáß Úä ØÑíŞ <a href="https://github.com/adel759/dev-point-edge/issues/new">İÊÍ ãæÖæÚ ÌÏíÏ ÈÇáãÔßáå</a> ÍÊì äÊãßä ãä ÊÍÓíä Ğáß. Ãí ÇŞÊÑÇÍÇÊ¡ ÊŞÇÑíÑ¡ æãÇ Åáì Ğáß .. åí ãæÖÚ ÊŞÏíÑ ßÈíÑ!</p>
+</div>

@@ -1,24 +1,24 @@
-[<< Back to home](https://github.com/adel759/dev-point-edge/wiki)
+<div dir="rtl" xml:lang="ar" lang="ar">
+<p><a href="https://github.com/adel759/dev-point-edge/wiki">&lt;&lt; ÇáÚæÏÉ Åáì ÇáÑÆíÓíÉ</a></p>
 
-Dev-Point Edge is not officially a forum version of Forumotion, as such you wont find reliable support for it on Dev-Point's official support forums. If you have any problems, questions, or doubts about Dev-Point Edge, please visit the section dedicated to its development on FM Design by clicking --> [**here**](http://arab-point.lolbb.com/f77-montada). Please also see some of the links below for unique support, questions, or discussions. 
+<p>Dev-Point Edge áíÓ ÑÓãíÇ äÓÎÉ áÔÑßå ÃÍáì ãäÊÏí¡ Úáì åĞÇ ÇáäÍæ áä ÊÌÏ ÏÚãÇ ãæËæŞÇ áĞáß Úáì ÏÚã ÇáãäÊÏíÇÊ ÇáÑÓãíÉ áÇÍáí ãäÊÏí. ÅĞÇ ßÇä áÏíß Ãí ãÔÇßá¡ ÃÓÆáÉ¡ Ãæ Ôßæß Íæá Dev-Point Edge¡ íÑÌì ÒíÇÑÉ ÇáŞÓã ÇáãÎÕÕ áĞáß Úáì äŞØå ÇáÚÑÈ ãä ÎáÇá ÇáäŞÑ -&gt; <a href="http://arab-point.lolbb.com/f77-montada"><strong>åäÇ</strong></a>. ÇäÙÑ ÃíÖÇ ÈÚÖ ÇáÑæÇÈØ ÃÏäÇå ááÍÕæá Úáì ÏÚã İÑíÏ ãä äæÚå¡ ÃÓÆáÉ¡ Ãæ ãäÇŞÔÇÊ.</p>
 
+<h3>
+<a id="user-content-ÇáÏÚã-ÇáÚÇã" class="anchor" href="#%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%85" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>ÇáÏÚã ÇáÚÇã</h3>
 
-### General Support
-If you need general support for Dev-Point Edge please visit the support section by clicking --> [**here**](http://arab-point.lolbb.com/f77-montada). Please use this section for questions, assistance with coding, or if you have problems during the installation.
+<p>ÅĞÇ ßäÊ ÈÍÇÌÉ Åáì ÇáÏÚã ÇáÚÇã ááÇÓÊÇíá íÑÌì ÒíÇÑÉ ŞÓã ÇáÏÚã Úä ØÑíŞ ÇáäŞÑ -&gt; <a href="http://arab-point.lolbb.com/f77-montada"><strong>åäÇ</strong></a>. ÇáÑÌÇÁ ÇÓÊÎÏÇã åĞÇ ÇáŞÓã áØÑÍ ÇáÃÓÆáÉ¡ æÇáãÓÇÚÏÉ İí ÇáÇßæÇÏ¡ Ãæ ÅĞÇ ßÇä áÏíß ãÔÇßá ÃËäÇÁ ÇáÊËÈíÊ.</p>
 
-When opening a support topic, please wait patiently for a reply as our staff is voluntary and only provides assistance during their free time. We'll try our best to answer your questions as quickly as possible !
+<p>ÚäÏ İÊÍ ãæÖæÚ ÇáÏÚã¡ íÑÌì ÇáÇäÊÙÇÑ ÈÕÈÑ ÇáÑÏ ãä ãæÙİíäÇ ÍËä Çäåã íŞÏãæÇ ÇáãÓÇÚÏÉ ÎáÇá ÃæŞÇÊ İÑÇÛåã. æäÍä Óæİ äÈĞá ŞÕÇÑì ÌåÏäÇ ááÑÏ Úáì ÇáÃÓÆáÉ ÇáÎÇÕÉ Èß İí ÃŞÑÈ æŞÊ ããßä!</p>
 
-#### Support Times
-Our staff is fully dedicated to your assistance _Monday - Friday_.*
+<h3>
+<a id="user-content-ÊÚÏíá-ÇáÇßæÇÏ" class="anchor" href="#%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%A7%D9%84%D8%A7%D9%83%D9%88%D8%A7%D8%AF" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>ÊÚÏíá ÇáÇßæÇÏ</h3>
 
-*_These times are mainly for the development team. You may still receive additional help from other users of Dev-Point Edge, and our staff depending on their schedule during the weekend._
+<p>áÃä Dev-Point Edge åæ äÓÎÉ ãÚÏáÉ ÈÔßá ßÈíÑ ãä ŞæÇáÈ phpBB2¡ ÈÚÖ ÇáÅÖÇİÇÊ ÇáÊí ÊÓÊÎÏãåÇ ŞÈá ÊËÈíÊ Dev-Point Edge ÑÈãÇ áã ÊÚÏ ÊÚãá. ÅĞÇ ßäÊ ÊÑÛÈ İí ÇáãÓÇÚÏÉ İí ÊÚÏíá ÇáßæÇÏ ááÚãá Úáí Dev-Point Edge ÇáÑÌÇÁ ÇáÖÛØ -&gt; <a href="http://arab-point.lolbb.com/f77-montada"><strong>åäÇ</strong></a>. äÍä äÑíÏ ÇáÍİÇÙ Úáí ÓÚÇÏå ÚãáÇÆäÇ¡ Úáì åĞÇ ÇáäÍæ İÅääÇ Óæİ äÈĞá ŞÕÇÑì ÌåÏäÇ áÊÚÏíá Çí ßæÏ ááÚãá Úáí Dev-Point Edge.</p>
 
+<h3>
+<a id="user-content-ÇáÇŞÊÑÇÍÇÊ-æÇáãáÇÍÙÇÊ" class="anchor" href="#%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B1%D8%A7%D8%AD%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%AD%D8%B8%D8%A7%D8%AA" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>ÇáÇŞÊÑÇÍÇÊ æÇáãáÇÍÙÇÊ</h3>
 
-### Plugin Conversion
-Because Dev-Point Edge is a heavily modified version of the phpbb3 templates, some plugins you used prior to installing Edge may no longer or partially work. If you'd like help in converting a plugin to work with Dev-Point Edge please click --> [**here**](http://arab-point.lolbb.com/f77-montada). We're dedicated to keeping our clients happy, as such we'll try our best to convert any plugin to work with Edge.
+<p>ÅĞÇ ßÇä áÏíß Ãí ÇŞÊÑÇÍÇÊ¡ ãáÇÍÙÇÊ¡ ãÔÇßá ¡ Çæ ËÛÑÇÊ ÊÑíÏ ÊŞÏíã ÊŞÑíÑÇ ÚäåÇ ÇáÑÌÇÁ ÇáÖÛØ -&gt; <a href="http://arab-point.lolbb.com/f77-montada"><strong>åäÇ</strong></a>. áÏíäÇ ŞÓã ãÎÕÕ áÓãÇÚ ÇŞÊÑÇÍÇÊßã æãáÇÍÙÇÊßã¡ æäÍÈ Ãä ÃÓãÚ ãÇ áÏíß áÊŞæáå! ãäĞ Çä ÈäíÊ Dev-Point Edge¡ İÅääÇ <strong><em>äÓÊãÚ</em></strong> ááãÓÊÎÏãíä¡ áĞáß áÇ ÊÎÇİæÇ Şæá ÇŞÊÑÇÍÇÊßã æãáÇÍÙÇÊßã áäÇ!</p>
 
-
-### Suggestions and Feedback
-If you have any suggestions, feedback, or bugs to report on Dev-Point Edge please click --> [**here**](http://arab-point.lolbb.com/f77-montada). We have a section dedicated to hearing your suggestions and feedback, and would love to hear what you have to say ! Since Dev-Point Edge is built by the community, we **_listen_** to the community, so don't be afraid to tell us your suggestions and feedback ! 
-
-Who knows ? Your ideas may just be implemented in the next release.
+<p>ãä íÚÑİ ¿ ŞÏ ÊäİĞ ÃİßÇÑß İí ÇáÅÕÏÇÑ ÇáŞÇÏã.</p>
+</div>

@@ -1,80 +1,91 @@
-[<< Back to DPE Control Panel Guide](https://github.com/adel759/dev-point-edge/wiki/FAE-Control-Panel-Guide)
+﻿<div dir="rtl" xml:lang="ar" lang="ar">
+<p><a href="https://github.com/adel759/dev-point-edge/wiki/DPE-Control-Panel-Guide">&lt;&lt; الرجوع إلى دليل لوحة تحكم DPE</a></p>
 
-Here we will walk you through installing Dev-Point Edge. Please note that to install DPE you MUST be logged into the foundation account on your forum, because the install requires founder-level access to the admin panel. If you're already logged into your founder account you're ready to go !
+<p>هنا سوف نريكم تثبيت Dev-Point Edge. يرجى ملاحظة أن لتثبيت DPE يجب أن تكون مسجلا بحساب مؤسس المنتدى، لأن التثبيت يتطلب الوصول إلى مستوى مؤسس المنتدي. إذا كنت بالفعل مسجيل الدخول إلى الحساب الخاص بالمؤسس اذا انت على استعداد للبدأ!</p>
 
-Before proceeding, if you have any questions or concerns about installing Dev-Point Edge, please know that we're willing to answer any questions you may have about the installation. To ask your question please leave a topic in --> [**this forum**](http://arab-point.lolbb.com/f77-montada).
+<p>قبل المتابعة، إذا كان لديك أي أسئلة أو استفسارات حول تثبيت Dev-Point Edge، واعلموا أننا على استعداد للرد على أية أسئلة قد تكون لديكم حول عملية التثبيت. لطرح سؤالك يرجى ترك موضوع في -&gt; <a href="http://arab-point.lolbb.com/f77-montada"><strong>هذا المنتدى</strong></a>.</p>
 
+<p><strong>الإنتقال السريع</strong></p>
 
-**Quick Navigation**
+<ol>
+<li><a href="#%D8%A7%D9%84%D9%86%D8%B3%D8%AE-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D8%B7%D9%8A-%D9%84%D9%84%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9-%D8%A8%D9%83">النسخ الاحتياطي للملفات الشخصية الخاصة بك</a></li>
+<li><a href="#%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF-%D9%84%D9%88%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D9%83%D9%85">إعداد لوحة التحكم</a></li>
+<li><a href="#%D8%AA%D8%AB%D8%A8%D9%8A%D8%AA-dev-point-edge">تثبيت Dev-Point Edge</a></li>
+<li><a href="#%D8%A3%D8%AF%D9%88%D8%A7%D8%AA-%D9%84%D9%88%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%A5%D8%B6%D8%A7%D9%81%D9%8A%D8%A9">أدوات لوحة التحكم الإضافية</a></li>
+</ol>
 
-1. [Backing up your personal files](#backing-up-your-personal-files)
-2. [Setting up the control panel](#setting-up-the-control-panel)
-3. [Installing Dev-Point Edge](#installing-dev-point-edge)
-4. [Additional control panel tools](#additional-control-panel-tools)
+<h2>
+<a id="user-content-النسخ-الاحتياطي-للملفات-الشخصية-الخاصة-بك" class="anchor" href="#%D8%A7%D9%84%D9%86%D8%B3%D8%AE-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D8%B7%D9%8A-%D9%84%D9%84%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9-%D8%A8%D9%83" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>النسخ الاحتياطي للملفات الشخصية الخاصة بك</h2>
 
-## Backing up your personal files
-Dev-Point Edge starts fresh as to avoid errors in installation, so this means your current theme, templates, and JavaScripts will be lost. Before installing Dev-Point Edge it's recommended that you backup the following content files on your computer in case you want to go back to your old theme or retrieve personal files for transfer into Dev-Point Edge.
+<p>Dev-Point Edge يبدأ من جديد لتجنب الأخطاء في التثبيت، لذلك هذا يعني الاستايل الحالي، والقوالب، واكواد الجافا سكريبت ستفقد جميعها. قبل تثبيت Dev-Point Edge من المستحسن عمل نسخة احتياطية من ملفات المحتوى التالية على جهاز الكمبيوتر الخاص بك في حال كنت ترغب في العودة إلى المظهر القديم أو استرداد الملفات الشخصية لنقلهم إلى Dev-Point Edge.</p>
 
-#### 1. CSS
+<h4>
+<a id="user-content-1-css" class="anchor" href="#1-css" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>1. CSS</h4>
 
-Location : Admin Panel > Display > Colors > CSS stylesheet
+<p>المكان: لوحة الاداره&gt; مظهر المنتدي&gt; الألوان&gt; ورقه تصميم CSS</p>
 
-Backup Method : Copy contents and save to text pad. CSS will be overwritten with the Dev-Point Edge minified stylesheet.
+<p>طريقة النسخ الاحتياطي: انسخ محتويات الصفحه واحفظها في ملف نصي. سيتم تغيير محتوي الـ CSS الخاص بك بأنماط Dev-Point Edge.</p>
 
-#### 2. JavaScript
+<h4>
+<a id="user-content-2-جافا-سكريبت" class="anchor" href="#2-%D8%AC%D8%A7%D9%81%D8%A7-%D8%B3%D9%83%D8%B1%D9%8A%D8%A8%D8%AA" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>2. جافا سكريبت</h4>
 
-Location : Admin Panel > Modules > JavaScript codes management
+<p>المكان: لوحة الاداره&gt; عناصر اضافيه&gt; إدارة أكواد Javascript</p>
 
-Backup Method : Edit the scripts you want to backup and copy their contents to a text pad. ( Make a text file for each script ) All JavaScripts will be deleted to prevent errors due to incompatibilities with the forum version.
+<p>طريقة النسخ الاحتياطي: تحرير النصوص التي تحتاج النسخ الاحتياطي وانسخ محتوياتها إلى ملف نصي. (اجعل ملف نصي لكل كود) سيتم حذف جميع ملفات الجافا سكريبت لمنع الأخطاء بسبب عدم التوافق مع إصدار المنتدى.</p>
 
-#### 3. Templates
+<h4>
+<a id="user-content-3-قوالب" class="anchor" href="#3-%D9%82%D9%88%D8%A7%D9%84%D8%A8" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>3. قوالب</h4>
 
-Location : Admin Panel > Display > Templates
+<p>المكان: لوحة الاداره&gt; مظهر المنتدي&gt; القوالب</p>
 
-Backup Method : Save any edited templates to a text pad that you want to keep. These will be overwritten later on in the installation.
+<p>طريقة النسخ الاحتياطي: احفظ أية قوالب معدله تحتاج النسخ الاحتياطي في ملف نصي. سيتم تغييرها في وقت لاحق في التثبيت لذلك قم بحذف جميع القوالب بعد حفظها.</p>
 
-#### 4. Images
+<h4>
+<a id="user-content-4-الصور" class="anchor" href="#4-%D8%A7%D9%84%D8%B5%D9%88%D8%B1" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>4. الصور</h4>
 
-Location : Admin Panel > Display > Pics Management > Advanced
+<p>المكان: لوحة الاداره&gt; مظهر المنتدي&gt; إدارة الصور&gt; خيارات متقدمة</p>
 
-Backup Method : Download and save OR copy the link of any images that you want to keep. All images will be replaced with Dev-Point Edge's default image set during installation.
+<p>طريقة النسخ الاحتياطي: قم بتحميل وحفظ أو نسخ رابط من أي الصور التي تريد الاحتفاظ بها. سيتم استبدال جميع الصور مع مجموعة الصورة الافتراضية Dev-Point Edge خلال التثبيت.</p>
 
+<h2>
+<a id="user-content-إعداد-لوحة-التحكم" class="anchor" href="#%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF-%D9%84%D9%88%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D9%83%D9%85" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>إعداد لوحة التحكم</h2>
 
-## Setting up the control panel
+<p>بعد الانتهاء من النسخ الاحتياطي لكافة الملفات التي تريد الاحتفاظ بها أو نقلها إلى DPE، حان الوقت لتثبيت لوحة التحكم. يستخدم Dev-Point Edge لوحة التحكم الخاصة به لتثبيت كافة الملفات الضرورية تلقائيا على منتداكم من موقع Github. يمكنك أيضا إلغاء تثبيت هذا الاستايل، أو للتحقق من التحديثات على Github باستخدام لوحة التحكم ذاتها ايضا. لتثبيت لوحة تحكم DPE عليك أن تذهب إلى المسار التالي في لوحة الاداره:</p>
 
-Once you've backed up all the files you want to keep or transfer to FAE, it's time to install the control panel. Dev-Point Edge uses its own control panel to automatically install all the necessary files on your forum from this Github Repository. You can also uninstall the theme, or check for updates on github using this very same control panel. To install the DPE Control Panel you need to go to the following path in your Admin Panel : 
+<p>المكان: لوحة الاداره&gt; عناصر اضافيه&gt; إدارة صفحات HTML&gt; (HTML) إنشاء باستعمال النمط المتقدم</p>
 
-Admin Panel > Modules > HTML Pages Management > Create in advanced mode (HTML)
+<p>ملء النموذج كما يلي: <em><a href="http://i35.servimg.com/u/f35/18/45/41/65/html-p10.png">(انظر الصورة)</a></em></p>
 
-Fill in the form as follows : _[(See Image)](http://i35.servimg.com/u/f35/18/45/41/65/html-p10.png)_
+<p><strong>العنوان:</strong> Dev-Point Edge Control Panel</p>
 
-**Title :** Dev-Point Edge Control Panel
+<p><strong>هل تود استعمال أعلى و أسفل صفحة منتداك؟ :</strong> نعم</p>
 
-**Do you wish to use your forum header and footer ? :** Yes
+<p><strong>استعمال هذه الصفحة كصفحة رئيسية؟ :</strong> لا</p>
 
-**Use this page as homepage ? :** No
+<p><strong>محتوى الصفحة:</strong> وأخيرا وليس آخرا تحتاج إلى نسخ محتويات من <a href="https://github.com/adel759/dev-point-edge/blob/master/installer.html">installer.html</a> وتضعهم كمحتوى صفحة الـ HTML الجديدة.</p>
 
-**Page Content :** Last but not least you need to copy the contents from [installer.html](https://github.com/adel759/dev-point-edge/blob/master/installer.html) and paste them as this new HTML page's page content.
+<p>وبمجرد الانتهاء من هذه الخطوات انقر على زر قدم.</p>
 
-Once you've completed these steps click the submit button and proceed to the next section.
+<h2>
+<a id="user-content-تثبيت-dev-point-edge" class="anchor" href="#%D8%AA%D8%AB%D8%A8%D9%8A%D8%AA-dev-point-edge" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>تثبيت Dev-Point Edge</h2>
 
+<p>الآن اصبح لديك لوحة تحكم DPE مثبتة، يمكنك أن تبدأ عملية التثبيت لـ Dev-Point Edge. للوصول إلى لوحة التحكم انقر على <a href="http://i35.servimg.com/u/f35/18/45/41/65/html-p11.png">العدسة المكبرة الصغيرة</a> في صفحة HTML التي تم إنشاؤها حديثا. عندما تفتح لوحة التحكم، انقر فوق زر <a href="http://i35.servimg.com/u/f35/18/45/41/65/instal10.png">"Install"</a> لبدء عملية التثبيت.</p>
 
-## Installing Dev-Point Edge
+<p>يجب أن تتحقق من <a href="http://i35.servimg.com/u/f35/18/45/41/65/instal11.png">رسالة التأكيد الثانوية</a>؛ هذه ستكون الفرصة الأخيرة لتعود وتقوم بالنسخ الاحتياطي لأي ملفات تريد الاحتفاظ بها. إذا قمت بنسخ احتياطي لكل ما تريد، انقر فوق زر "موافق" لبدء عملية التثبيت، وإلا انقر على زر "إلغاء" إذا كان لديك أعمال غير منجزة لانهائها قبل تثبيت DPE.</p>
 
-Now that you have the DPE Control Panel installed, you can begin the installation process for Dev-Point Edge. To get to the control panel click the [small magnifying glass](http://i35.servimg.com/u/f35/18/45/41/65/html-p11.png) on your newly created HTML page. Once you're in your control panel, click the ["Install"](http://i35.servimg.com/u/f35/18/45/41/65/instal10.png) button to begin the installation process. 
+<p>بعد النقر على "موافق" كل ما عليك القيام به هو الجلوس، وربما الحصول على وجبة خفيفة، ومشاهدة عملية التثبيت تكتمل. بمجرد أن يصل التثبيت الي 100٪ يكون تم تثبيت Dev-Point Edge بنجاح! التهاني والترحيب لنظرة جديدة للمنتدي!</p>
 
-You should be met with a [secondary confirmation message](http://i35.servimg.com/u/f35/18/45/41/65/instal11.png) ; this will be your last chance to go back and backup any files you want to keep. If you backed up everything you wanted to, click the "Ok" button to begin the installation, otherwise click "Cancel" if you have unfinished business to clean up before installing FAE. 
+<p><img src="https://camo.githubusercontent.com/401d1427b6b2c47fba45cdc951ae2efa12dcbda6/687474703a2f2f692e696d6775722e636f6d2f7451495742516d2e67696625443825394631" alt="" data-canonical-src="http://i.imgur.com/tQIWBQm.gif%D8%9F1">
+<em>*ليست سرعه التثبيت الفعليه</em></p>
 
-After clicking "Ok" all you need to do is sit back, maybe grab a snack, and watch the installation process unfold. Once the installation reaches 100% you have successfully installed Dev-Point Edge ! Congratulations and welcome to a NEW look for Dev-Point !
+<h2>
+<a id="user-content-أدوات-لوحة-التحكم-الإضافية" class="anchor" href="#%D8%A3%D8%AF%D9%88%D8%A7%D8%AA-%D9%84%D9%88%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%A5%D8%B6%D8%A7%D9%81%D9%8A%D8%A9" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>أدوات لوحة التحكم الإضافية</h2>
 
-![](http://i.imgur.com/tQIWBQm.gif?1)
-_*Not actual installation speed_
+<p>وبمجرد الانتهاء من التثبيت اثنين من الإجراءات الجديدة تظهر لك. واحد هو " تثبيت" والآخر هو "Checking for updates"، وInstall سميت ب "Reinstall". لمزيد من المعلومات حول هذه الأدوات الرجاء الضغط على الرابط الذي يهمك.</p>
 
-
-## Additional Control Panel Tools
-
-Once the installation has completed two new actions are unlocked ; One is "Uninstallation" and the other is "Check for updates", install is also renamed to "Reinstall". For more information on these tools please click on the link that interests you.
-
-- [Reinstalling](https://github.com/adel759/dev-point-edge/wiki/Reinstalling)
-- [Uninstalling](https://github.com/adel759/dev-point-edge/wiki/Uninstalling)
-- [Checking for updates](https://github.com/adel759/dev-point-edge/wiki/Checking-for-updates)
+<ul>
+<li><a href="https://github.com/adel759/dev-point-edge/wiki/Reinstalling">إعادة تثبيت</a></li>
+<li><a href="https://github.com/adel759/dev-point-edge/wiki/Uninstalling">إلغاء تثبيت</a></li>
+<li><a href="https://github.com/adel759/dev-point-edge/wiki/Checking-for-updates">التحقق من وجود تحديثات</a></li>
+</ul>
+</div>

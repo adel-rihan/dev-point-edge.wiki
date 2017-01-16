@@ -1,14 +1,18 @@
-[<< Back to DPE Control Panel Guide](https://github.com/adel759/dev-point-edge/wiki/FAE-Control-Panel-Guide)
+<div dir="rtl" xml:lang="ar" lang="ar">
+<p><a href="https://github.com/adel759/dev-point-edge/wiki/DPE-Control-Panel-Guide">&lt;&lt; ÇáÑÌæÚ Åáì Ïáíá áæÍÉ ÊÍßã DPE</a></p>
 
-Once Dev-Point Edge has been installed, the ability to reinstall will become available.
+<p>ÈãÌÑÏ ÊËÈíÊ Dev-Point Edge¡ ÊÕÈÍ áß ÇáŞÏÑÉ Úáì ÅÚÇÏÉ ÊËÈíÊå ãÑå ÇÎÑí.</p>
 
-![](http://i35.servimg.com/u/f35/18/21/60/73/captur10.png)
+<p><img src="https://camo.githubusercontent.com/4968687ac595f3c8974b7bd8dd2d9b44a73d1f20/687474703a2f2f6933352e73657276696d672e636f6d2f752f6633352f31382f32312f36302f37332f63617074757231302e706e67" alt="" data-canonical-src="http://i35.servimg.com/u/f35/18/21/60/73/captur10.png"></p>
 
-Clicking reinstall will bring up the same confirmation as install, because it does the exact same thing only you're reinstalling all files related to Dev-Point Edge. You should only reinstall FAE for the following reasons.
+<p>ÚäÏ ÇáÖÛØ Úáí ÅÚÇÏÉ ÇáÊËÈíÊ ÓÊÙåÑ äİÓ ÑÓÇáå ÇáÊÃßíÏ ßãÇ ÙåÑÊ ÚÊÏ ÇáÊËÈíÊ¡ áÃäå íİÚá ÇáÔíÁ äİÓå ÈÇáÖÈØ İŞØ ÇäÊ ÊÚíÏ ÊËÈíÊ ßá ÇáãáİÇÊ ÇáãÊÚáŞÉ ÈÜ Dev-Point Edge. íÌÈ ÅÚÇÏÉ ÇáÊËÈíÊ DPE ááÃÓÈÇÈ ÇáÊÇáíÉ İŞØ.</p>
 
-1. The install didn't complete successfully.
-2. You messed up the templates, JavaScripts, CSS, or certain options and don't know how to fix them.
-3. You made no major changes and just want to sync all files on the forum with the files on Github.
-4. You made changes to FAE, but weren't satisfied with the results and want to revert to the default theme.
+<ol>
+<li>ÇáÊËÈíÊ áã íßÊãá ÈäÌÇÍ.</li>
+<li>ÇİÓÏÊ ÇáŞæÇáÈ¡ ÇßæÇÏ ÇáÌÇİÇÓßÑíÈÊ¡ æÑŞå ÇáÜ CSS¡ Ãæ ÎíÇÑÇÊ ãÚíäÉ¡ æáÇ ÊÚÑİ ßíİíÉ ÇÕáÇÍåÇ.</li>
+<li>áã ÊÌÑ ÃíÉ ÊÛííÑÇÊ ßÈíÑÉ æÊÑíÏ İŞØ ãÒÇãäÉ ßÇİÉ ÇáãáİÇÊ Úáì ÇáãäÊÏì ãÚ ÇáãáİÇÊ Úáì Github.</li>
+<li>ÇÌÑíÊ ÊÛííÑÇÊ Úáì DPE¡ æáßäß áã Êßä ÑÇÖíÇ Úä ÇáäÊÇÆÌ æÊÑíÏ ÇáÚæÏÉ Åáì ÇáÔßá ÇáÇİÊÑÇÖí.</li>
+</ol>
 
-Please remember to backup any personal content files that you want to keep before reinstalling, because all templates, css, and javascripts will be deleted.
+<p>íÑÌì ÊĞßÑ Úãá äÓÎ ÇÍÊíÇØí áÃí ãÍÊæí ÔÎÕí ÊÑíÏ Ãä ÊÍÊİÙ ÈåÇ ŞÈá ÅÚÇÏÉ ÇáÊËÈíÊ¡ áÃäå ÓíÊã ÍĞİ ÌãíÚ ÇáŞæÇáÈ¡ æÑŞå ÇáÜ CSS¡ æÇáÌÇİÇÓßÑíÈÊÓ.</p>
+</div>
